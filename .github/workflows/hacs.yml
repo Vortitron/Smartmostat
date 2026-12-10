@@ -19,7 +19,7 @@ jobs:
         uses: hacs/action@main
         with:
           category: integration
-          # Brands: no home-assistant/brands entry yet (optional for custom
-          # integrations). Topics: must be set by the owner in the GitHub
-          # repository settings; remove "topics" here once they are added.
-          ignore: brands topics
+          # Brand icons ship in custom_components/smartmostat/brand/.
+          # Topics: must be set by the owner in the GitHub repository
+          # settings; remove this line once they are added.
+          ignore: topics
